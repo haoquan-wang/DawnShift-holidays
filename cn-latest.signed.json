@@ -1,0 +1,342 @@
+{
+  "envelope_version": 1,
+  "algorithm": "Ed25519",
+  "key_id": "dawnshift-prod-ed25519-v1",
+  "payload_sha256": "6c0fc7550eb6b21db733ef59a38b9e12490981eb23c618bbad9f3924d3589367",
+  "signature_base64": "NxC+NBab5CTsn7StONQuVvP0kF/hWIFHi509m+pGzPrULGTJ3XQVUyrAedFDP0qI+51v7Qq4i9QVhQ0VgJRaAA==",
+  "payload": {
+    "schema_version": 2,
+    "region": "CN",
+    "pack_version": 20270101,
+    "published_at": "2026-11-15T00:00:00Z",
+    "source": "国务院办公厅关于2027年部分节假日安排的通知（2028年为预置历法推算）",
+    "years": {
+      "2026": {
+        "confidence": "official",
+        "notice_ref": "国办发明电〔2025〕号"
+      },
+      "2027": {
+        "confidence": "official",
+        "notice_ref": "国办发明电〔2026〕号"
+      },
+      "2028": {
+        "confidence": "provisional",
+        "notice_ref": "历法预置推算·待官宣"
+      }
+    },
+    "holidays": {
+      "2026-01-01": {
+        "zh": "元旦",
+        "en": "New Year's Day",
+        "confidence": "official"
+      },
+      "2026-02-16": {
+        "zh": "除夕",
+        "en": "Lunar New Year Eve",
+        "confidence": "official"
+      },
+      "2026-02-17": {
+        "zh": "春节",
+        "en": "Spring Festival",
+        "confidence": "official"
+      },
+      "2026-02-18": {
+        "zh": "春节假期",
+        "en": "Spring Festival",
+        "confidence": "official"
+      },
+      "2026-02-19": {
+        "zh": "春节假期",
+        "en": "Spring Festival",
+        "confidence": "official"
+      },
+      "2026-02-20": {
+        "zh": "春节假期",
+        "en": "Spring Festival",
+        "confidence": "official"
+      },
+      "2026-02-21": {
+        "zh": "春节假期",
+        "en": "Spring Festival",
+        "confidence": "official"
+      },
+      "2026-02-22": {
+        "zh": "春节假期",
+        "en": "Spring Festival",
+        "confidence": "official"
+      },
+      "2026-04-05": {
+        "zh": "清明节",
+        "en": "Qingming",
+        "confidence": "official"
+      },
+      "2026-05-01": {
+        "zh": "劳动节",
+        "en": "Labour Day",
+        "confidence": "official"
+      },
+      "2026-06-19": {
+        "zh": "端午节",
+        "en": "Dragon Boat",
+        "confidence": "official"
+      },
+      "2026-09-25": {
+        "zh": "中秋节",
+        "en": "Mid-Autumn",
+        "confidence": "official"
+      },
+      "2026-10-01": {
+        "zh": "国庆节",
+        "en": "National Day",
+        "confidence": "official"
+      },
+      "2026-10-02": {
+        "zh": "国庆假期",
+        "en": "National Day",
+        "confidence": "official"
+      },
+      "2026-10-03": {
+        "zh": "国庆假期",
+        "en": "National Day",
+        "confidence": "official"
+      },
+      "2026-10-04": {
+        "zh": "国庆假期",
+        "en": "National Day",
+        "confidence": "official"
+      },
+      "2026-10-05": {
+        "zh": "国庆假期",
+        "en": "National Day",
+        "confidence": "official"
+      },
+      "2026-10-06": {
+        "zh": "国庆假期",
+        "en": "National Day",
+        "confidence": "official"
+      },
+      "2026-10-07": {
+        "zh": "国庆假期",
+        "en": "National Day",
+        "confidence": "official"
+      },
+      "2027-01-01": {
+        "zh": "元旦",
+        "en": "New Year's Day",
+        "confidence": "official"
+      },
+      "2027-01-02": {
+        "zh": "元旦假期",
+        "en": "New Year",
+        "confidence": "official"
+      },
+      "2027-01-03": {
+        "zh": "元旦假期",
+        "en": "New Year",
+        "confidence": "official"
+      },
+      "2027-02-05": {
+        "zh": "除夕",
+        "en": "Lunar New Year Eve",
+        "confidence": "official"
+      },
+      "2027-02-06": {
+        "zh": "春节",
+        "en": "Spring Festival",
+        "confidence": "official"
+      },
+      "2027-02-07": {
+        "zh": "春节假期",
+        "en": "Spring Festival",
+        "confidence": "official"
+      },
+      "2027-02-08": {
+        "zh": "春节假期",
+        "en": "Spring Festival",
+        "confidence": "official"
+      },
+      "2027-02-09": {
+        "zh": "春节假期",
+        "en": "Spring Festival",
+        "confidence": "official"
+      },
+      "2027-02-10": {
+        "zh": "春节假期",
+        "en": "Spring Festival",
+        "confidence": "official"
+      },
+      "2027-02-11": {
+        "zh": "春节假期",
+        "en": "Spring Festival",
+        "confidence": "official"
+      },
+      "2027-02-12": {
+        "zh": "春节假期",
+        "en": "Spring Festival",
+        "confidence": "official"
+      },
+      "2027-02-13": {
+        "zh": "春节假期",
+        "en": "Spring Festival",
+        "confidence": "official"
+      },
+      "2027-04-03": {
+        "zh": "清明节",
+        "en": "Qingming",
+        "confidence": "official"
+      },
+      "2027-04-04": {
+        "zh": "清明假期",
+        "en": "Qingming",
+        "confidence": "official"
+      },
+      "2027-04-05": {
+        "zh": "清明假期",
+        "en": "Qingming",
+        "confidence": "official"
+      },
+      "2027-05-01": {
+        "zh": "劳动节",
+        "en": "Labour Day",
+        "confidence": "official"
+      },
+      "2027-05-02": {
+        "zh": "劳动节假期",
+        "en": "Labour Day",
+        "confidence": "official"
+      },
+      "2027-05-03": {
+        "zh": "劳动节假期",
+        "en": "Labour Day",
+        "confidence": "official"
+      },
+      "2027-05-04": {
+        "zh": "劳动节假期",
+        "en": "Labour Day",
+        "confidence": "official"
+      },
+      "2027-05-05": {
+        "zh": "劳动节假期",
+        "en": "Labour Day",
+        "confidence": "official"
+      },
+      "2027-06-09": {
+        "zh": "端午节",
+        "en": "Dragon Boat",
+        "confidence": "official"
+      },
+      "2027-09-15": {
+        "zh": "中秋节",
+        "en": "Mid-Autumn",
+        "confidence": "official"
+      },
+      "2027-10-01": {
+        "zh": "国庆节",
+        "en": "National Day",
+        "confidence": "official"
+      },
+      "2027-10-02": {
+        "zh": "国庆假期",
+        "en": "National Day",
+        "confidence": "official"
+      },
+      "2027-10-03": {
+        "zh": "国庆假期",
+        "en": "National Day",
+        "confidence": "official"
+      },
+      "2027-10-04": {
+        "zh": "国庆假期",
+        "en": "National Day",
+        "confidence": "official"
+      },
+      "2027-10-05": {
+        "zh": "国庆假期",
+        "en": "National Day",
+        "confidence": "official"
+      },
+      "2027-10-06": {
+        "zh": "国庆假期",
+        "en": "National Day",
+        "confidence": "official"
+      },
+      "2027-10-07": {
+        "zh": "国庆假期",
+        "en": "National Day",
+        "confidence": "official"
+      },
+      "2028-01-01": {
+        "zh": "元旦",
+        "en": "New Year's Day",
+        "confidence": "provisional"
+      },
+      "2028-01-25": {
+        "zh": "除夕",
+        "en": "Lunar New Year Eve",
+        "confidence": "provisional"
+      },
+      "2028-01-26": {
+        "zh": "春节",
+        "en": "Spring Festival",
+        "confidence": "provisional"
+      },
+      "2028-01-27": {
+        "zh": "春节假期",
+        "en": "Spring Festival",
+        "confidence": "provisional"
+      },
+      "2028-01-28": {
+        "zh": "春节假期",
+        "en": "Spring Festival",
+        "confidence": "provisional"
+      },
+      "2028-01-29": {
+        "zh": "正月初四",
+        "en": "Spring Festival",
+        "confidence": "provisional"
+      },
+      "2028-01-30": {
+        "zh": "春节假期",
+        "en": "Spring Festival",
+        "confidence": "provisional"
+      },
+      "2028-01-31": {
+        "zh": "春节假期",
+        "en": "Spring Festival",
+        "confidence": "provisional"
+      }
+    },
+    "makeup_workdays": {
+      "2027-01-31": {
+        "zh": "春节调休补班",
+        "en": "Spring Festival makeup",
+        "confidence": "official",
+        "replaces_weekday": 4
+      },
+      "2027-02-14": {
+        "zh": "春节调休补班",
+        "en": "Spring Festival makeup",
+        "confidence": "official",
+        "replaces_weekday": 5
+      },
+      "2027-05-08": {
+        "zh": "五一调休补班",
+        "en": "Labour Day makeup",
+        "confidence": "official",
+        "replaces_weekday": 3
+      },
+      "2027-09-26": {
+        "zh": "国庆调休补班",
+        "en": "National Day makeup",
+        "confidence": "official",
+        "replaces_weekday": 4
+      },
+      "2027-10-09": {
+        "zh": "国庆调休补班",
+        "en": "National Day makeup",
+        "confidence": "official",
+        "replaces_weekday": 5
+      }
+    }
+  }
+}
