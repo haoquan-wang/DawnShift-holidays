@@ -2,12 +2,12 @@
   "envelope_version": 1,
   "algorithm": "Ed25519",
   "key_id": "dawnshift-prod-ed25519-v1",
-  "payload_sha256": "b045479d93523fa57080159631953acab42ca505656bb90a69bb29209ec46d2c",
-  "signature_base64": "954KB4Dto1rGwAVWrnUPsxwat3S3VV6deg+gyZ8jC0SH4qxJ0cRSkriCsBIZ3TZKNCTXm+n3AMpBVn8KViCDBw==",
+  "payload_sha256": "6c0fc7550eb6b21db733ef59a38b9e12490981eb23c618bbad9f3924d3589367",
+  "signature_base64": "NxC+NBab5CTsn7StONQuVvP0kF/hWIFHi509m+pGzPrULGTJ3XQVUyrAedFDP0qI+51v7Qq4i9QVhQ0VgJRaAA==",
   "payload": {
     "schema_version": 2,
     "region": "CN",
-    "pack_version": 20270102,
+    "pack_version": 20270101,
     "published_at": "2026-11-15T00:00:00Z",
     "source": "国务院办公厅关于2027年部分节假日安排的通知（2028年为预置历法推算）",
     "years": {
@@ -20,8 +20,8 @@
         "notice_ref": "国办发明电〔2026〕号"
       },
       "2028": {
-        "confidence": "official",
-        "notice_ref": "热更新测试·2028官宣"
+        "confidence": "provisional",
+        "notice_ref": "历法预置推算·待官宣"
       }
     },
     "holidays": {
@@ -268,42 +268,42 @@
       "2028-01-01": {
         "zh": "元旦",
         "en": "New Year's Day",
-        "confidence": "official"
+        "confidence": "provisional"
       },
       "2028-01-25": {
         "zh": "除夕",
         "en": "Lunar New Year Eve",
-        "confidence": "official"
+        "confidence": "provisional"
       },
       "2028-01-26": {
         "zh": "春节",
         "en": "Spring Festival",
-        "confidence": "official"
+        "confidence": "provisional"
       },
       "2028-01-27": {
         "zh": "春节假期",
         "en": "Spring Festival",
-        "confidence": "official"
+        "confidence": "provisional"
       },
       "2028-01-28": {
         "zh": "春节假期",
         "en": "Spring Festival",
-        "confidence": "official"
+        "confidence": "provisional"
       },
       "2028-01-29": {
         "zh": "正月初四",
         "en": "Spring Festival",
-        "confidence": "official"
+        "confidence": "provisional"
       },
       "2028-01-30": {
         "zh": "春节假期",
         "en": "Spring Festival",
-        "confidence": "official"
+        "confidence": "provisional"
       },
       "2028-01-31": {
         "zh": "春节假期",
         "en": "Spring Festival",
-        "confidence": "official"
+        "confidence": "provisional"
       }
     },
     "makeup_workdays": {
